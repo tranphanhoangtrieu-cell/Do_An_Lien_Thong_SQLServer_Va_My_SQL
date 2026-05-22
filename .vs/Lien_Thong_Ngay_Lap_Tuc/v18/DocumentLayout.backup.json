@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Hoc_Dai_Hoc\\Cong_Nghe_Thong_Tin\\C\u01A1_S\u1EDF_D\u1EEF_Li\u1EC7u_Ph\u00E2n_T\u00E1n\\\u0110\u1ED3_\u00C1n\\Ri\u00EAng\\Code_Lien_Thong\\Do_An_Rieng\\Lien_Thong_Ngay_Lap_Tuc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{87B11351-4514-4F68-BB42-2A0A378022F8}|Tu_SQL_Server_Sang_MySQL\\Tu_SQL_Server_Sang_MySQL.pyproj|E:\\Hoc_Dai_Hoc\\Cong_Nghe_Thong_Tin\\C\u01A1_S\u1EDF_D\u1EEF_Li\u1EC7u_Ph\u00E2n_T\u00E1n\\\u0110\u1ED3_\u00C1n\\Ri\u00EAng\\Code_Lien_Thong\\Do_An_Rieng\\Lien_Thong_Ngay_Lap_Tuc\\Tu_SQL_Server_Sang_MySQL\\Tu_SQL_Server_Sang_MySQL.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{87B11351-4514-4F68-BB42-2A0A378022F8}|Tu_SQL_Server_Sang_MySQL\\Tu_SQL_Server_Sang_MySQL.pyproj|solutionrelative:Tu_SQL_Server_Sang_MySQL\\Tu_SQL_Server_Sang_MySQL.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{75504045-d02f-44e5-bf60-5f60df380e8b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Tu_SQL_Server_Sang_MySQL.py",
+              "DocumentMoniker": "E:\\Hoc_Dai_Hoc\\Cong_Nghe_Thong_Tin\\C\u01A1_S\u1EDF_D\u1EEF_Li\u1EC7u_Ph\u00E2n_T\u00E1n\\\u0110\u1ED3_\u00C1n\\Ri\u00EAng\\Code_Lien_Thong\\Do_An_Rieng\\Lien_Thong_Ngay_Lap_Tuc\\Tu_SQL_Server_Sang_MySQL\\Tu_SQL_Server_Sang_MySQL.py",
+              "RelativeDocumentMoniker": "Tu_SQL_Server_Sang_MySQL\\Tu_SQL_Server_Sang_MySQL.py",
+              "ToolTip": "E:\\Hoc_Dai_Hoc\\Cong_Nghe_Thong_Tin\\C\u01A1_S\u1EDF_D\u1EEF_Li\u1EC7u_Ph\u00E2n_T\u00E1n\\\u0110\u1ED3_\u00C1n\\Ri\u00EAng\\Code_Lien_Thong\\Do_An_Rieng\\Lien_Thong_Ngay_Lap_Tuc\\Tu_SQL_Server_Sang_MySQL\\Tu_SQL_Server_Sang_MySQL.py",
+              "RelativeToolTip": "Tu_SQL_Server_Sang_MySQL\\Tu_SQL_Server_Sang_MySQL.py",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAABYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-04-21T16:42:40.268Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

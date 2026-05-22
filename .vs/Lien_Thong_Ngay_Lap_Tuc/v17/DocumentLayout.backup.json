@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Hoc_Dai_Hoc\\Cong_Nghe_Thong_Tin\\C\u01A1_S\u1EDF_D\u1EEF_Li\u1EC7u_Ph\u00E2n_T\u00E1n\\\u0110\u1ED3_\u00C1n\\Ri\u00EAng\\Code_Lien_Thong\\Do_An_Rieng\\Lien_Thong_Ngay_Lap_Tuc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{87B11351-4514-4F68-BB42-2A0A378022F8}|Tu_SQL_Server_Sang_MySQL\\Tu_SQL_Server_Sang_MySQL.pyproj|E:\\Hoc_Dai_Hoc\\Cong_Nghe_Thong_Tin\\C\u01A1_S\u1EDF_D\u1EEF_Li\u1EC7u_Ph\u00E2n_T\u00E1n\\\u0110\u1ED3_\u00C1n\\Ri\u00EAng\\Code_Lien_Thong\\Do_An_Rieng\\Lien_Thong_Ngay_Lap_Tuc\\Tu_SQL_Server_Sang_MySQL\\Tu_SQL_Server_Sang_MySQL.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{87B11351-4514-4F68-BB42-2A0A378022F8}|Tu_SQL_Server_Sang_MySQL\\Tu_SQL_Server_Sang_MySQL.pyproj|solutionrelative:Tu_SQL_Server_Sang_MySQL\\Tu_SQL_Server_Sang_MySQL.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Tu_SQL_Server_Sang_MySQL.py",
+              "DocumentMoniker": "E:\\Hoc_Dai_Hoc\\Cong_Nghe_Thong_Tin\\C\u01A1_S\u1EDF_D\u1EEF_Li\u1EC7u_Ph\u00E2n_T\u00E1n\\\u0110\u1ED3_\u00C1n\\Ri\u00EAng\\Code_Lien_Thong\\Do_An_Rieng\\Lien_Thong_Ngay_Lap_Tuc\\Tu_SQL_Server_Sang_MySQL\\Tu_SQL_Server_Sang_MySQL.py",
+              "RelativeDocumentMoniker": "Tu_SQL_Server_Sang_MySQL\\Tu_SQL_Server_Sang_MySQL.py",
+              "ToolTip": "E:\\Hoc_Dai_Hoc\\Cong_Nghe_Thong_Tin\\C\u01A1_S\u1EDF_D\u1EEF_Li\u1EC7u_Ph\u00E2n_T\u00E1n\\\u0110\u1ED3_\u00C1n\\Ri\u00EAng\\Code_Lien_Thong\\Do_An_Rieng\\Lien_Thong_Ngay_Lap_Tuc\\Tu_SQL_Server_Sang_MySQL\\Tu_SQL_Server_Sang_MySQL.py",
+              "RelativeToolTip": "Tu_SQL_Server_Sang_MySQL\\Tu_SQL_Server_Sang_MySQL.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-05-18T04:37:24.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
